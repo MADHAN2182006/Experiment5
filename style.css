@@ -1,0 +1,218 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page Background */
+body{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+/* Main Card */
+.container{
+width:100%;
+max-width:550px;
+padding:25px;
+border-radius:15px;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(12px);
+box-shadow:0 10px 25px rgba(0,0,0,0.25);
+color:white;
+}
+
+/* Title */
+h1{
+text-align:center;
+margin-bottom:20px;
+font-size:28px;
+}
+
+/* Input Area */
+.input-area{
+display:flex;
+gap:10px;
+margin-bottom:15px;
+flex-wrap:wrap;
+}
+
+input{
+flex:1;
+min-width:0;
+padding:10px;
+border:none;
+border-radius:6px;
+outline:none;
+font-size:15px;
+}
+
+/* Buttons */
+button{
+padding:10px 14px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+font-weight:bold;
+transition:0.3s;
+white-space:nowrap;
+}
+
+button:hover{
+opacity:0.85;
+}
+
+#addBtn{
+background:#00c9a7;
+color:white;
+}
+
+#clearAll{
+background:#ff5f5f;
+color:white;
+margin-top:10px;
+}
+
+#toggleTheme{
+background:#222;
+color:white;
+margin-top:10px;
+}
+
+/* Search Box */
+#searchInput{
+width:100%;
+margin-bottom:12px;
+padding:10px;
+border-radius:6px;
+border:none;
+}
+
+/* Task List */
+ul{
+list-style:none;
+max-height:300px;
+overflow-y:auto;
+overflow-x:hidden;
+padding-right:4px;
+}
+
+/* Task Item */
+li{
+background:white;
+color:#333;
+padding:12px;
+margin:8px 0;
+border-radius:8px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:10px;
+flex-wrap:wrap;
+box-shadow:0 3px 10px rgba(0,0,0,0.15);
+transition:0.2s;
+}
+
+/* Task Text */
+li span{
+flex:1;
+word-break:break-word;
+}
+
+/* Completed Task */
+.completed{
+text-decoration:line-through;
+opacity:0.6;
+}
+
+/* Task Buttons */
+.task-buttons{
+display:flex;
+gap:6px;
+flex-wrap:wrap;
+}
+
+.task-buttons button{
+padding:6px 10px;
+font-size:12px;
+}
+
+.edit{
+background:#ffc107;
+color:black;
+}
+
+.delete{
+background:#dc3545;
+color:white;
+}
+
+/* Stats */
+.stats{
+margin-top:15px;
+text-align:center;
+font-size:14px;
+}
+
+/* Dark Mode */
+.dark{
+background:linear-gradient(135deg,#1f1f1f,#121212);
+}
+
+.dark .container{
+background:rgba(0,0,0,0.6);
+}
+
+.dark li{
+background:#333;
+color:white;
+}
+
+/* ----------- RESPONSIVE DESIGN ----------- */
+
+/* Tablet */
+@media (max-width:768px){
+
+.container{
+max-width:100%;
+padding:20px;
+}
+
+h1{
+font-size:24px;
+}
+
+}
+
+/* Mobile */
+@media (max-width:500px){
+
+.input-area{
+flex-direction:column;
+}
+
+#addBtn{
+width:100%;
+}
+
+button{
+width:100%;
+}
+
+li{
+flex-direction:column;
+align-items:flex-start;
+}
+
+.task-buttons{
+width:100%;
+display:flex;
+justify-content:flex-end;
+}
+
+}
